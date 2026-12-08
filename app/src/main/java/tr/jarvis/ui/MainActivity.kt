@@ -159,6 +159,8 @@ class MainActivity : Activity() {
                 (AppState.userText.isNotEmpty() || AppState.jarvisText.isNotEmpty())) {
                 AppState.userText = ""; AppState.jarvisText = ""
             }
+            // an unanswered confirmation (e.g. a mail draft) expires after 3 minutes
+            AppState.confirm?.let { if (it.phase == AppState.Confirm.Phase.ASK && System.currentTimeMillis() - it.createdAt > 3 * 60_000) AppState.confirm = null }
             AppState.card?.let { if (System.currentTimeMillis() - it.shownAt > 5 * 60_000 && AppState.mode == AppState.Mode.IDLE && !AppState.dictating) AppState.card = null }
             refresh()
             val fast = AppState.listenDeadline > 0 || now - AppState.sessionEndedAt < 5000 || shownTimers.isNotEmpty()

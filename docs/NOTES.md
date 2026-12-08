@@ -173,6 +173,8 @@ Akış: Live oturumunda `foto_cek` aracı → JPEG → gemini-3.5-flash-lite + g
   - Kodda örnek adlar genelleştirildi (Ahmet Bey, Zeynep).
 - 2026-12-08 gece: Depo `https://github.com/osman-yahya/jarvis-on-device` (kullanıcı oluşturdu). README, CLAUDE.md, docs/NOTES.md, docs/screenshots (notlar bulanıklaştırıldı; kamera kareleri ve web'den gelen telifli görseller konmadı), local.properties.example.
 
+- 2026-12-08 23:15 **Gmail bağlandı**: kullanıcı GMAIL_USER'ı yazdı (geçerli bir gmail adresi; değeri hiçbir yerde gösterilmedi). IMAP ile okuma ✅ (2 okunmamış Google güvenlik e-postası, ekrana tablo olarak çizildi). eposta_hazirla → onay kartı ✅ ("kendime" → iş adresi, konu ve metin gösterildi) → İptal'e dokunuldu, **gönderilmedi** (eposta_gonder çağrısı 0). Gönderme testi kullanıcıya bırakıldı (sesle "evet" ya da Gönder'e dokunarak). Cevaplanmayan onay kartı 3 dk sonra kendiliğinden kapanıyor.
+
 ## Açık konular / sıradaki
 - [ ] Toolchain yeri onayı → JDK 17 + SDK kurulumu
 - [x] Paket silme yapıldı
@@ -186,7 +188,8 @@ Akış: Live oturumunda `foto_cek` aracı → JPEG → gemini-3.5-flash-lite + g
 - [x] Söz kesme (kullanıcı denedi)
 - [ ] Kullanıcıyla test: 'boşver', tıklatmayla uyanma (eşik 1.2 m/s²), yüz görünce selamlama (Zeynep 'seen' hatırlatması bekliyor), kamera düğmesi, titreme düzeldi mi
 - [x] JARVIS_PIN yazıldı
-- [ ] GMAIL_USER (Jarvis'in Gmail adresi) local.properties'e yazılacak → e-posta testi (kullanıcı onayıyla kendine bir test maili)
+- [x] GMAIL_USER yazıldı, IMAP girişi doğrulandı
+- [ ] Kullanıcı kendine test e-postası göndersin (SMTP henüz denenmedi)
 - [ ] BOOT_COMPLETED testi
 - [ ] Cila: sıcak yedek oturum, offline sesli mesajlar, transkript ve kart çakışması, hayalet transkript filtresi
 - [ ] Karar: faturalandırma açılıp gemini-4-live mı, yoksa ücretsiz 2.5 native audio mu?
