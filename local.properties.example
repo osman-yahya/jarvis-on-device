@@ -1,0 +1,16 @@
+# Copy to local.properties (git-ignored) and fill in. Never commit the real file.
+sdk.dir=/Users/<you>/jarvis-dev/toolchain/android-sdk
+
+# Google AI Studio key (Gemini Live + vision)
+GEMINI_API_KEY=
+
+# PIN that unlocks Jarvis (and, later, exits kiosk mode)
+JARVIS_PIN=
+
+# Gmail account Jarvis sends/reads mail with, and its 16-char app password (spaces/quotes are ignored)
+GMAIL_USER=
+GMAIL_KEY=
+
+# Who "kendime / iş" and "iCloud'uma" mean
+JARVIS_OWNER_EMAIL=
+JARVIS_OWNER_ICLOUD=
